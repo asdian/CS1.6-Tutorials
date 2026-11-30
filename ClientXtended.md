@@ -6,7 +6,7 @@ Client Xtended is a [MetaHook](Chapter%20I%20-%20B.md) plugin for Counter-Strike
 
 > [!IMPORTANT]
 >
-> - Made **only** for the **build 8684** Steam version of the game. Other builds are not supported, and custom releases (NoSteam, etc.) might not work.
+> - Made **only** for the **build 8684** of the game. Other builds are not supported, and custom releases (like csldr) might not work.
 > - **Windows only.**
 > - **Not tested for online play**, so playing online with it is not recommended.
 > - It is still a work in progress and not considered stable.
@@ -25,13 +25,6 @@ Client Xtended is a [MetaHook](Chapter%20I%20-%20B.md) plugin for Counter-Strike
 ## Download
 
 Download from [GameBanana](https://gamebanana.com/mods/660356).
-
-You need **both** files:
-
-| File                         | Contains                                                           |
-| ---------------------------- | ------------------------------------------------------------------ |
-| `client_xtended.zip`         | `ClientXtended.dll`, `ClientXtended_amxx.dll`, `clientxtended.inc` |
-| `clientxtended_20261118.zip` | Newer `ClientXtended.dll` only                                     |
 
 ## Requirements
 
@@ -252,10 +245,7 @@ public CmdCam(id)
 
 Each native's parameters are described in the include file.
 
-> [!NOTE]
-> In the current public download, `CX_SetAnimExt` only loops the `ref_aim_<animext>` pose, and `clientxtended.inc` does not declare `CX_SetAnimExt` or `CX_ClearAnimExt`.
-
-### $\color{GreenYellow}{Custom\ /\ Extended\ Player\ Sequence\ Animations}$
+### $\color{GreenYellow}{Extended\ Player\ Sequence\ Animations}$
 
 There are two ways to change how a player model animates:
 
