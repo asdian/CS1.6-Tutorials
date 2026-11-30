@@ -90,7 +90,7 @@ My personal and first MetaHookSv plugin which aimed to be complementary of my CC
 
 ### $\color{ProcessBlue}{Client\ Xtended}$
 
-Client Xtended is a MetaHook Plugin to increase precache limit (you read it right) to around ~4096, and some quality improvements mimicking CSO. This plugin is made **_only_** for build 8684. Full feature list and usages: [(click)](#ClientXtended.md).
+Client Xtended is a MetaHook Plugin to increase precache limit (you read it right) to around ~4096, and some quality improvements mimicking CSO. This plugin is made **_only_** for build 8684. Full feature list and usages: [(click)](ClientXtended.md).
 
 #### $\color{GreenYellow}{Installation\ Steps}$
 
