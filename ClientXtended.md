@@ -1,6 +1,6 @@
 # Client Xtended
 
-## Features, installation, usage and known issues.
+## Features, installation, usage, and known issues.
 
 Client Xtended is a [MetaHook](Chapter%20I%20-%20B.md) plugin for Counter-Strike 1.6. It raises engine limits, loads CS:Online (CSO) style assets, and lets AMX Mod X plugins control what players see.
 
