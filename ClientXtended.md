@@ -42,12 +42,12 @@ Features that need the modified Renderer: viewmodel sprites, viewmodel muzzlefla
 
 ### $\color{GreenYellow}{Client\ Plugin}$
 
-1. Extract `ClientXtended.dll` from `client_xtended.zip` into `cstrike\metahook\plugins`.
-2. Extract `ClientXtended.dll` from `clientxtended_20261118.zip` into the same folder, and **overwrite** the older one.
-3. Open `cstrike\metahook\configs\plugins.lst` with any text editor.
-4. Write `ClientXtended.dll` at the **bottom** of the list, then save it.
-5. Open `cstrike\delta.lst` with any text editor.
-6. Find **every** `modelindex`, `viewmodel` and `weaponmodel` entry, change the value `10` to `16`, then save it. Leave entries that already show `16`.
+0. Strongly recommended to make backups.
+1. Extract all the folders from `ClientXtended <date>.rar` into `cstrike`.
+2. Open `cstrike\metahook\configs\plugins.lst` with any text editor.
+3. Write `ClientXtended.dll` at the **bottom** of the list, then save it.
+4. Open `cstrike\delta.lst` with any text editor.
+5. Find **every** `modelindex`, `viewmodel` and `weaponmodel` entry, change the value `10` to `16`, then save it. Leave entries that already show `16`.
 
 ```
 DEFINE_DELTA( modelindex, DT_INTEGER, 10, 1.0 ),    // before
