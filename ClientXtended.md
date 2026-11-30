@@ -34,7 +34,7 @@ Download from [GameBanana](https://gamebanana.com/mods/660356).
 - A **modified** `Renderer.dll`, for some visual features (see the warning below).
 
 > [!WARNING]
-> Client Xtended calls functions that the official MetaHookSv `Renderer.dll` does not have. Using the two together is expected to crash the game. Use my modified Renderer made for Client Xtended.
+> Client Xtended calls functions that the official MetaHookSv `Renderer.dll` does not have. Using the two together is expected to crash the game. Use my modified Renderer made for Client Xtended. It's included in the zip/rar from GB.
 
 Features that need the modified Renderer: viewmodel sprites, viewmodel muzzleflashes, extra viewmodels, texture sprites and CSO reflections.
 
