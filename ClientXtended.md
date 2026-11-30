@@ -279,9 +279,7 @@ If both are active on a player, `PlayerSeq` is shown. `AnimExt` takes over again
 
 ### General Extended Sequences List
 
-I don't have permission to share my modified Half-Life Asset Manager that can view the contents of `.seq` files. So, I will list all of them here
-
-The list comes from the packs of 159 player models that have all 13 packs. **Pack** is the number in `<model>N.seq`. Placeholder entries are left out.
+I don't have permission to share my modified Half-Life Asset Manager that can view the contents of `.seq` files. So, I will list all of them here. The list comes from the packs of 159 player models that have all 13 packs. **Pack** is the number in `<model>N.seq`. Placeholder entries are left out.
 
 **Set** shows which models have the animation:
 
