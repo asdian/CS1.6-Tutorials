@@ -394,17 +394,16 @@ The full name is `ref_<state>_<name>` when standing and `crouch_<state>_<name>` 
 
 These are full names.
 
-| Animations                                                                                                                                                                                                 | Pack | Set      |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | -------- |
-| `soccer_crouch_idle`, `soccer_crouch_idle_upper`, `soccer_crouchrun`, `soccer_crouchrun_upper`, `soccer_idle1`, `soccer_idle1_upper`, `soccer_run`, `soccer_run_upper`, `soccer_walk`, `soccer_walk_upper` | 1    | B        |
-| `emotion01` to `emotion10`                                                                                                                                                                                 | 3    | All      |
-| `zombiekick`                                                                                                                                                                                               | 8    | All      |
-| `emotion11`                                                                                                                                                                                                | 9    | All      |
-| `crouchgunkata`, `crouchgunkata_end`                                                                                                                                                                       | 11   | A        |
-| `gunkata`, `gunkata_end`                                                                                                                                                                                   | 11   | All      |
-| `crouch_gunkata`, `crouch_gunkata_end`                                                                                                                                                                     | 11   | B        |
-| `roll`                                                                                                                                                                                                     | 13   | All      |
-| `shop_initial`, `shop_machine_gun`, `shop_machinegun`, `shop_rifle`, `shop_rocket`, `shop_sniper`, `shop_violin`                                                                                           | 13   | 2 models |
+| Animations                                                                                                                                                                                                 | Pack | Set |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | --- |
+| `soccer_crouch_idle`, `soccer_crouch_idle_upper`, `soccer_crouchrun`, `soccer_crouchrun_upper`, `soccer_idle1`, `soccer_idle1_upper`, `soccer_run`, `soccer_run_upper`, `soccer_walk`, `soccer_walk_upper` | 1    | B   |
+| `emotion01` to `emotion10`                                                                                                                                                                                 | 3    | All |
+| `zombiekick`                                                                                                                                                                                               | 8    | All |
+| `emotion11`                                                                                                                                                                                                | 9    | All |
+| `crouchgunkata`, `crouchgunkata_end`                                                                                                                                                                       | 11   | A   |
+| `gunkata`, `gunkata_end`                                                                                                                                                                                   | 11   | All |
+| `crouch_gunkata`, `crouch_gunkata_end`                                                                                                                                                                     | 11   | B   |
+| `roll`                                                                                                                                                                                                     | 13   | All |
 
 **Exceptions**
 
