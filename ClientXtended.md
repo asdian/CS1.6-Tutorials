@@ -422,8 +422,6 @@ These are full names.
 - `emotion06` is missing from `buffclass20s2tr`, `buffclass21s1ct`, `buffclass21s2ct`.
 - `roll` is missing from `y20s1leechang`.
 - `buffclass24s4ct` (set A) also has the `soccer` animations.
-- The `shop_` animations are only on `buffclass19s3ct` and `buffclass20s3tr`.
-- `ma_tankerblue` has only four packs, with the weapon names `at4`, `dragontail`, `katana`, `skullaxe`, `soccer`, plus the `soccer_` animations.
 
 #### PlayerSeq
 
