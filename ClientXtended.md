@@ -54,7 +54,7 @@ DEFINE_DELTA( modelindex, DT_INTEGER, 10, 1.0 ),    // before
 DEFINE_DELTA( modelindex, DT_INTEGER, 16, 1.0 ),    // after
 ```
 
-7. Add `-heapsize 131072` to your game's launch options. This gives the game more memory for large amounts of resources.
+7. Add `-heapsize 4194304` to your game's launch options. This gives the game more memory for large amounts of resources.
 8. Start the game and type _`mh_pluginlist`_ in the console. Client Xtended should be listed.
 
 ### $\color{GreenYellow}{AMX\ Mod\ X\ Module}$
