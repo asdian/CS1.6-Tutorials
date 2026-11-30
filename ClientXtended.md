@@ -531,7 +531,7 @@ stock bool:UTIL_PlayerAnimation(const iPlayer, const szAnim[])
 }
 ```
 
-- Modify to your needs.
+-> Modify to your needs.
 
 This example gives a player katana animations on the knife when they say `/katana`. The player model needs the `katana` animations, which come from CSO animation packs.
 
