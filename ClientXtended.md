@@ -488,6 +488,51 @@ The server names weapon animations `ref_<state>_<base>` and `crouch_<state>_<bas
 - `CX_ClearAnimExt` removes **everything your plugin set** on that player, for all base weapons. Other plugins' swaps stay.
 - Always clear with `viewer` set to `0`. The module forgets a swap after the first clear, so clearing one viewer at a time only reaches the first.
 
+For standard/built-in sequences in the `.mdl` file, I recommend to use this code block instead of using `m_szAnimextension`:
+
+```pawn
+// iSide: 0 = left pistol ("shoot"), 1 = right pistol ("shoot2")
+stock Play_ShootAnim(id, iSide)
+{
+	new const szSuffix[][] = { "", "_1", "_2" }
+	new szAnim[48]
+	new bool:bDuck = (get_entvar(id, var_flags) & FL_DUCKING) ? true : false
+
+	for (new i = 0; i < sizeof(szSuffix); i++)
+	{
+		formatex(szAnim, charsmax(szAnim), "%s_%s_dualpistols%s", bDuck ? "crouch" : "ref", iSide ? "shoot2" : "shoot", szSuffix[i])
+		if (UTIL_PlayerAnimation(id, szAnim))
+			break
+	}
+
+	// If the hand change still looks blended in-game, try (CS sets this for non-looping attack anims):
+	set_entvar(id, var_effects, get_entvar(id, var_effects) | EF_NOINTERP)
+}
+
+stock bool:UTIL_PlayerAnimation(const iPlayer, const szAnim[])
+{
+	new iAnimDesired, Float:flFrameRate, Float:flGroundSpeed, bool:bLoops
+
+	if ((iAnimDesired = lookup_sequence(iPlayer, szAnim, flFrameRate, bLoops, flGroundSpeed)) == -1)
+		return false   // model has no such sequence: leave CS's own animation alone
+
+	new Float:flGameTime = get_gametime()
+	set_entvar(iPlayer, var_frame, 0.0)
+	set_entvar(iPlayer, var_framerate, 1.0)
+	set_entvar(iPlayer, var_animtime, flGameTime)
+	set_entvar(iPlayer, var_sequence, iAnimDesired)
+
+	set_member(iPlayer, m_fSequenceLoops, _:bLoops)
+	set_member(iPlayer, m_fSequenceFinished, 0)
+	set_member(iPlayer, m_flFrameRate, flFrameRate)
+	set_member(iPlayer, m_flGroundSpeed, flGroundSpeed)
+	set_member(iPlayer, m_flLastEventCheck, flGameTime)
+	return true
+}
+```
+
+- Modify to your needs.
+
 This example gives a player katana animations on the knife when they say `/katana`. The player model needs the `katana` animations, which come from CSO animation packs.
 
 ```pawn
