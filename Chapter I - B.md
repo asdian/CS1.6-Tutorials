@@ -101,6 +101,8 @@ Client Xtended is a MetaHook Plugin to increase precache limit (you read it righ
 3. Open cstrike\delta.lst with any text editor.
 4. Find every parameter that contains modelindex, viewmodel, weaponmodel, then change the value from 10 to 16, and save it.
 
+[Read more about Client Xtended](ClientXtended.md)
+
 Other known third party plugins are listed [here](https://github.com/MetaHookSv/MetaHookSv#plugins), under `(third-party)` tag.
 
 :globe_with_meridians: [Telegram Channel](https://t.me/dxcave)\
