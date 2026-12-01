@@ -88,6 +88,8 @@ My personal and first MetaHookSv plugin which aimed to be complementary of my CC
 6. Find any `buyzone`, `flash_`, and `c4` entries, then change `640hud7` string of them to `null`.
 7. Compile `MetaUI_AddonPlugin.sma`, place the compiled file `MetaUI_AddonPlugin.amxx` into `plugins` folder, and write `MetaUI_AddonPlugin.amxx` into `configs/plugins.ini`. [Compiling Tutorial: [Local](https://forums.alliedmods.net/showthread.php?t=130511) or [Online](https://gamebanana.com/tuts/19340)]
 
+[Read more about MetaUI](MetaUI.md)
+
 ### $\color{ProcessBlue}{Client\ Xtended}$
 
 Client Xtended is a MetaHook Plugin to increase precache limit (you read it right) to around ~4096, and some quality improvements mimicking CSO. This plugin is made **_only_** for build 8684. Full feature list and usages: [(click)](ClientXtended.md).
