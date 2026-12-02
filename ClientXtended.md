@@ -60,7 +60,7 @@ DEFINE_DELTA( modelindex, DT_INTEGER, 16, 1.0 ),    // after
 ### $\color{GreenYellow}{AMX\ Mod\ X\ Module}$
 
 1. Copy `ClientXtended_amxx.dll` into `cstrike\addons\amxmodx\modules`.
-2. Copy `clientxtended.inc` into `cstrike\addons\amxmodx\scripting\include`.
+2. Copy `clientxtended.inc` into `cstrike\addons\amxmodx\scripting\include` folder or your working folder.
 3. Open `cstrike\addons\amxmodx\configs\modules.ini` and add `clientxtended` on a new line.
 4. Start a map and type _`amxx modules`_ in the console to check that the module is running.
 
