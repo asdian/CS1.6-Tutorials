@@ -149,14 +149,14 @@ Next, you need to prepare your custom v_models. Minimum requirements for your cu
 
 3. Bind the texture files using one of these specific names:
 
-| Texture name in the v_model            | Hand type     |
-| -------------------------------------- | ------------- |
-| `#256256hand.bmp`                      | `maleorg`     |
-| `#256252hand.bmp`                      | `maleorg`     |
-| `#512512cso_highq_hand__long_512.bmp`  | `malelong`    |
-| `#512512cso_girl_hand.bmp`             | `femaleshort` |
-| `#508506cso_girl_hand.bmp`             | `femaleshort` |
-| `#512512cso_girl_hand_long.bmp`        | `femalelong`  |
+| Texture name in the v_model           | Hand type     |
+| ------------------------------------- | ------------- |
+| `#256256hand.bmp`                     | `maleorg`     |
+| `#256252hand.bmp`                     | `maleorg`     |
+| `#512512cso_highq_hand__long_512.bmp` | `malelong`    |
+| `#512512cso_girl_hand.bmp`            | `femaleshort` |
+| `#508506cso_girl_hand.bmp`            | `femaleshort` |
+| `#512512cso_girl_hand_long.bmp`       | `femalelong`  |
 
 4. Set the texture dimension inside the v_model to (4x1).
 
@@ -226,7 +226,7 @@ kill		640	640hud241	172	16	48	16
 
 <a id="external-model-textures"></a>
 
-In a p_, w_ or player model, give a small placeholder texture a name that starts with `#` followed by the size the model was made for, such as `#256256beamgun.bmp` (256x256). Then put the real image in `cstrike\models\texture` under the same name.
+In a p*, w* or player model, give a small placeholder texture a name that starts with `#` followed by the size the model was made for, such as `#256256beamgun.bmp` (256x256). Then put the real image in `cstrike\models\texture` under the same name.
 
 - Supported formats: `.bmp`, `.tga`, `.png`, `.jpg` and `.jpeg`.
 - The image can be any size.
@@ -241,13 +241,13 @@ The HUD portrait is loaded from `resource\hud\portrait\hud_<modelname>.tga`.
 
 `<key>` is the class key you pass to `metaui_classmenu_add`.
 
-| File                                                   | Content                                   |
-| ------------------------------------------------------ | ----------------------------------------- |
-| `gfx\vgui\<key>.tga`                                   | Class portrait                            |
-| `gfx\vgui\t_random.tga`, `ct_random.tga`               | Auto-select portraits                     |
-| `resource\ccx_classstats.ini`                          | Stat bars                                 |
-| `resource\ccx_classdesc_english.txt`                   | Descriptions, token `CCX_Desc_<key>`      |
-| `resource\UI\CSO_ClassMenu.res`                        | Menu layout                               |
+| File                                     | Content                              |
+| ---------------------------------------- | ------------------------------------ |
+| `gfx\vgui\<key>.tga`                     | Class portrait                       |
+| `gfx\vgui\t_random.tga`, `ct_random.tga` | Auto-select portraits                |
+| `resource\ccx_classstats.ini`            | Stat bars                            |
+| `resource\ccx_classdesc_english.txt`     | Descriptions, token `CCX_Desc_<key>` |
+| `resource\UI\CSO_ClassMenu.res`          | Menu layout                          |
 
 Stat bars go from 0 to 30:
 
@@ -299,20 +299,20 @@ public CmdCrosshair(id)
 
 <a id="natives"></a>
 
-| Native                                                        | Purpose                                          |
-| ------------------------------------------------------------- | ------------------------------------------------ |
-| `metaui_send_extstats`                                        | Send health, armor and ammo values above 255     |
-| `metaui_set_custom_weapon`                                    | Use a custom HUD for the player's weapon         |
-| `metaui_set_ammo2`                                            | Update the second ammo counter                   |
-| `metaui_set_crosshair`                                        | Hide or show the crosshair and scope             |
-| `metaui_set_bombsitepos`                                      | Place a bombsite on the radar                    |
-| `metaui_classmenu_clear` / `_add` / `_send`                   | Build and send the class list                    |
-| `metaui_send_killfx`                                          | Show a kill banner                               |
-| `metaui_send_assist`                                          | Add an assist to a killfeed entry                |
-| `metaui_send_deathmsg`                                        | Add a kill the game did not report (C4)          |
-| `metaui_send_haloaim`                                         | Control the HaloGunEX charge gauge               |
-| `metaui_is_active`                                            | Check a player slot (see the limitations below)  |
-| `metaui_get_msgid`                                            | Get the ID of the `MetaUI` message               |
+| Native                                      | Purpose                                         |
+| ------------------------------------------- | ----------------------------------------------- |
+| `metaui_send_extstats`                      | Send health, armor and ammo values above 255    |
+| `metaui_set_custom_weapon`                  | Use a custom HUD for the player's weapon        |
+| `metaui_set_ammo2`                          | Update the second ammo counter                  |
+| `metaui_set_crosshair`                      | Hide or show the crosshair and scope            |
+| `metaui_set_bombsitepos`                    | Place a bombsite on the radar                   |
+| `metaui_classmenu_clear` / `_add` / `_send` | Build and send the class list                   |
+| `metaui_send_killfx`                        | Show a kill banner                              |
+| `metaui_send_assist`                        | Add an assist to a killfeed entry               |
+| `metaui_send_deathmsg`                      | Add a kill the game did not report (C4)         |
+| `metaui_send_haloaim`                       | Control the HaloGunEX charge gauge              |
+| `metaui_is_active`                          | Check a player slot (see the limitations below) |
+| `metaui_get_msgid`                          | Get the ID of the `MetaUI` message              |
 
 Each native's parameters are described in the include file.
 
@@ -338,31 +338,31 @@ If no class list is sent, players see the normal CS 1.6 menus.
 
 ### $\color{GreenYellow}{Radar}$
 
-| Setting               | Default | Meaning                                           |
-| --------------------- | ------- | ------------------------------------------------- |
-| `cl_radar_draw`       | 1       | Show the radar                                    |
-| `cl_radar_size`       | 200     | Size in pixels, 100 to 400                        |
-| `cl_radar_zoom`       | 10.0    | Zoom level, 0.1 to 100                            |
-| `cl_radar_rotate`     | 1       | Rotate with your view                             |
-| `cl_radar_alpha`      | 255     | Opacity, 0 to 255                                 |
-| `cl_radar_brightness` | 1.0     | Brightness, 0.1 to 10                             |
-| `cl_radar_location`   | 1       | Show the location name                            |
-| `cl_radar_location_y` | 10      | Gap between the radar and the location name       |
+| Setting               | Default | Meaning                                     |
+| --------------------- | ------- | ------------------------------------------- |
+| `cl_radar_draw`       | 1       | Show the radar                              |
+| `cl_radar_size`       | 200     | Size in pixels, 100 to 400                  |
+| `cl_radar_zoom`       | 10.0    | Zoom level, 0.1 to 100                      |
+| `cl_radar_rotate`     | 1       | Rotate with your view                       |
+| `cl_radar_alpha`      | 255     | Opacity, 0 to 255                           |
+| `cl_radar_brightness` | 1.0     | Brightness, 0.1 to 10                       |
+| `cl_radar_location`   | 1       | Show the location name                      |
+| `cl_radar_location_y` | 10      | Gap between the radar and the location name |
 
 ### $\color{GreenYellow}{Crosshair}$
 
-| Setting                    | Meaning                                                                                     |
-| -------------------------- | ------------------------------------------------------------------------------------------- |
-| `cl_crosshair_type`        | `0` cross, `1` cross and dot, `2` circle and dot, `3` all, `4` dot. Added by MetaUI         |
-| `cl_crosshair_color`       | Color as `"R G B"`                                                                          |
-| `cl_crosshair_size`        | `auto`, `small`, `medium` or `large`                                                        |
-| `cl_crosshair_translucent` | Additive drawing                                                                            |
-| `cl_dynamiccrosshair`      | Spread while moving and shooting                                                            |
+| Setting                    | Meaning                                                                             |
+| -------------------------- | ----------------------------------------------------------------------------------- |
+| `cl_crosshair_type`        | `0` cross, `1` cross and dot, `2` circle and dot, `3` all, `4` dot. Added by MetaUI |
+| `cl_crosshair_color`       | Color as `"R G B"`                                                                  |
+| `cl_crosshair_size`        | `auto`, `small`, `medium` or `large`                                                |
+| `cl_crosshair_translucent` | Additive drawing                                                                    |
+| `cl_dynamiccrosshair`      | Spread while moving and shooting                                                    |
 
 ### $\color{GreenYellow}{Server\ Commands}$
 
-| Command          | Meaning                                                                                                           |
-| ---------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Command           | Meaning                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------- |
 | `MetaUI_swapsite` | Admin command from the companion plugin. Swaps bombsites A and B on maps where they are detected the wrong way |
 
 The swapped maps are saved in `addons\amxmodx\configs\MetaUI_bombsites.ini`.
