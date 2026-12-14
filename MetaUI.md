@@ -92,7 +92,7 @@ A rendered overhead radar showing players, hostages, the bomb and bombsites, wit
 
 The hand texture of your current player model is applied to every supported v_model. See [the guide](#dynamic-hand-texture).
 
-### $\color{ProcessBlue}{Dynamic\ Hand\ Textures2}$
+### $\color{ProcessBlue}{New\ Character\ Menu}$
 
 A CSO style class picker with a portrait, description and stat bars for each class. It appears when a server plugin sends MetaUI a class list.
 
