@@ -88,11 +88,11 @@ A rendered overhead radar showing players, hostages, the bomb and bombsites, wit
 - Custom sniper scope overlay.
 - Charge gauge for the HaloGunEX weapon, driven by the server.
 
-### $\color{ProcessBlue}{Dynamic\ Hands}$
+### $\color{ProcessBlue}{Dynamic\ Hand\ Textures}$
 
 The hand texture of your current player model is applied to every supported v_model. See [the guide](#dynamic-hand-texture).
 
-### $\color{ProcessBlue}{Class\ Selection}$
+### $\color{ProcessBlue}{Dynamic\ Hand\ Textures2}$
 
 A CSO style class picker with a portrait, description and stat bars for each class. It appears when a server plugin sends MetaUI a class list.
 
