@@ -88,7 +88,7 @@ A rendered overhead radar showing players, hostages, the bomb and bombsites, wit
 - Custom sniper scope overlay.
 - Charge gauge for the HaloGunEX weapon, driven by the server.
 
-### $\color{ProcessBlue}{Class\ Selection}$
+### $\color{ProcessBlue}{New\ Class\ Selection}$
 
 A CSO style class picker with a portrait, description and stat bars for each class. It appears when a server plugin sends MetaUI a class list.
 
