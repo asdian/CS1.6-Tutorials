@@ -88,7 +88,7 @@ A rendered overhead radar showing players, hostages, the bomb and bombsites, wit
 - Custom sniper scope overlay.
 - Charge gauge for the HaloGunEX weapon, driven by the server.
 
-### $\color{ProcessBlue}{Dynamic\ Hand\ Textures}$
+### $\color{ProcessBlue}{Dynamic\ Hands}$
 
 The hand texture of your current player model is applied to every supported v_model. See [the guide](#dynamic-hand-texture).
 
