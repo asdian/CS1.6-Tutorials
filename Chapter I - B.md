@@ -22,8 +22,10 @@ Very first MetaHook version is just "MetaHook" developed by Nagist. There's also
 
 1. Download MetaHookSv from [here](https://github.com/MetaHookSv/MetaHookSv/releases).
 2. Extract the package into a new, blank/separate folder.
+   <br>
    > [!TIP]
    > Avoid using spaces for name of that new folder, just in case something quirk happenss.
+   > <br>
 3. Run the `MetahookInstaller.exe`.
 4. Slightly different methods between to variants.
 
