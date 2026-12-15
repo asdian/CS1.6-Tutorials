@@ -57,6 +57,9 @@ DEFINE_DELTA( modelindex, DT_INTEGER, 16, 1.0 ),    // after
 7. Add `-heapsize 4194304` to your game's launch options. This gives the game more memory for large amounts of resources.
 8. Start the game and type _`mh_pluginlist`_ in the console. Client Xtended should be listed.
 
+> [!NOTE]
+> **Only if you replace the default player models:** untick **Enable HD models if available** (Options > Video) and set `mp_consistency 0` on the server. See [Replacing the default player models](#replacing-the-default-player-models).
+
 ### $\color{GreenYellow}{AMX\ Mod\ X\ Module}$
 
 1. Copy `ClientXtended_amxx.dll` into `cstrike\addons\amxmodx\modules`.
@@ -627,6 +630,18 @@ public fw_KnifeDeploy_Post(weapon)
 - Engine beams, particles and lights can only use the first four attachments.
 - Version 2026 models lose some quality: each vertex follows only one bone, textures are reduced to 256 colors and at most 512x512, and texture coordinates are rounded.
 - Very long CSO "wide" animations may lose some frames or very small movements.
+
+#### Replacing the default player models
+
+> [!WARNING]
+> **Turn off HD models.** With **Enable HD models if available** ticked (Options > Video), the game loads the default characters from `cstrike_hd\models\player\`, not from `cstrike\models\player\`. The HD models don't have the CSO animations (for example `m134`) and name the dual pistol animations differently, so characters can show the wrong animation or the `dummy` pose.
+
+After you replace a default model (`arctic`, `gign`, `terror` and so on) with another one, you may see these console messages:
+
+| Message | Cause | What to do |
+| :--- | :--- | :--- |
+| `VerifyIntegrityForPhysicObjectConfig: "models/player/<name>/<name>.mdl" failed the crc32-bonechunk integrity check` | BulletPhysics: `<name>_physics.txt` next to the model was made for a different model. | Redo the physics file for the new model, or rename the old one. |
+| `Server is enforcing file consistency for models/player/<name>/<name>.mdl` | The game checks that default player models have not been replaced. | Set `mp_consistency 0`: add the line to `cstrike\listenserver.cfg` (game started from the menu) or `cstrike\server.cfg` (dedicated server), then restart the server. |
 
 ### $\color{GreenYellow}{Visual\ Effects}$
 

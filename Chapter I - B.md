@@ -100,6 +100,7 @@ Client Xtended is a MetaHook Plugin to increase precache limit (you read it righ
 2. Install as written on the [general](#colorgreenyellowgeneral-installation) guide.
 3. Open cstrike\delta.lst with any text editor.
 4. Find every parameter that contains modelindex, viewmodel, weaponmodel, then change the value from 10 to 16, and save it.
+5. Only if you replace the default player models: untick **Enable HD models if available** (Options > Video), and add `mp_consistency 0` to `cstrike\listenserver.cfg` (or `cstrike\server.cfg` on a dedicated server). [Why?](ClientXtended.md#replacing-the-default-player-models)
 
 [Read more about Client Xtended](ClientXtended.md)
 
