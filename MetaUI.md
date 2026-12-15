@@ -86,7 +86,6 @@ A rendered overhead radar showing players, hostages, the bomb and bombsites, wit
 
 - Custom crosshair with five styles, which spreads as you move and shoot.
 - Custom sniper scope overlay.
-- Charge gauge for the HaloGunEX weapon, driven by the server.
 
 ### $\color{ProcessBlue}{Dynamic\ Hand\ Textures}$
 
@@ -310,7 +309,6 @@ public CmdCrosshair(id)
 | `metaui_send_killfx`                        | Show a kill banner                              |
 | `metaui_send_assist`                        | Add an assist to a killfeed entry               |
 | `metaui_send_deathmsg`                      | Add a kill the game did not report (C4)         |
-| `metaui_send_haloaim`                       | Control the HaloGunEX charge gauge              |
 | `metaui_is_active`                          | Check a player slot (see the limitations below) |
 | `metaui_get_msgid`                          | Get the ID of the `MetaUI` message              |
 
